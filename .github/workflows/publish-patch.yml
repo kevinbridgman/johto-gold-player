@@ -57,6 +57,7 @@ jobs:
           python3 build-tools/patch_cave_village.py /tmp/pokegold
           python3 build-tools/patch_brin_art.py /tmp/pokegold
           python3 build-tools/patch_riley_gym.py /tmp/pokegold
+          python3 build-tools/patch_riley_leader.py /tmp/pokegold
       - name: Build modified ROM and generate IPS
         run: |
           make -C /tmp/pokegold gold -j"$(nproc)"
@@ -75,6 +76,8 @@ jobs:
         run: python3 build-tools/validate_cave_village.py /tmp/pokegold/pokegold.gbc
       - name: Validate Coach Brin graphics and scope
         run: /tmp/exp-validation/bin/python build-tools/validate_brin_art.py /tmp/pokegold/pokegold.gbc
+      - name: Validate Riley team, badge and artwork scope
+        run: /tmp/exp-validation/bin/python build-tools/validate_riley_leader.py /tmp/pokegold/pokegold.gbc
       - name: Register immutable release (no ROM)
         run: python3 build-tools/publish_release.py --baseline /tmp/johto-original.gbc --patch /tmp/johto-release.ips
       - name: Publish IPS and catalog to public repository

@@ -1,0 +1,43 @@
+{
+  "status": "pass",
+  "rom_sha1": "7148acc1f511cdf8c035f5263cf07dc3cdd417bd",
+  "selection_scope_cases": 64,
+  "checks": [
+    "six exact native teams/moves parsed",
+    "ordinary Misty party unchanged",
+    "six overworld poses, 56x56 portrait and Tidal Badge popup",
+    "one badge event at reserved bit 189",
+    "award after retail win/whiteout boundary",
+    "existing map and warp geometry checked by village validator"
+  ],
+  "limitations": [
+    "Controlled battle/save fixtures do not establish balance or full campaign compatibility."
+  ],
+  "version": "1.12",
+  "rgbds": "1.0.4",
+  "upstream_commit": "2bbfba60051acfbed96d68fb5e40173a06df67d8",
+  "clean_recipe_build_matches_native_tested_rom": true,
+  "compatibility": {
+    "status": "pass",
+    "unchanged_ram_symbols": 13199,
+    "bonus_event": 189,
+    "new_sprite_id": 97,
+    "trainer_group": 18,
+    "trainer_id": 2,
+    "maps": "unchanged from v1.11",
+    "ordinary_badges": "unchanged"
+  },
+  "native_checks": {
+    "actual_published_v1_11_fixture_rom_matches": true,
+    "v1_11_gym_normal_save_import_keeps_six_starters": true,
+    "leader_intro_and_six_opponents_loaded": true,
+    "decline_does_not_start_battle_or_award_badge": true,
+    "real_six_opponent_battle_win_awards_badge": true,
+    "loss_blackout_halves_money_without_awarding_badge": true,
+    "normal_save_full_emulator_reopen_keeps_badge_and_six_starters": true,
+    "original_badge_sets_stay_zero": true,
+    "statue_shows_player_name_and_badge": true,
+    "popup_close_restores_exact_map_palette": true
+  },
+  "native_fixture": "Game setup uses a skipped introduction/gym spawn in the prior ROM only, native-generated level-100 starters with matching OT IDs and retained Razor Leaf for the winning fixture; a native-generated level-5 Magikarp for the losing fixture. Reopens use clean release ROMs and normal SRAM saves. Balance/full campaign unverified."
+}

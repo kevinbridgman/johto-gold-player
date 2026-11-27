@@ -74,8 +74,8 @@ if gym:
  g=grid('CaveRileyGym',5,6,'TilesetEliteFourRoom');r=reachable(g,(4,11),[(4,3),(2,7)])
  for q in [(4,4),(3,7),(4,9),(5,9),(5,11)]:assert q in r,('gym approach blocked',q)
  assert g[3,9]==7 and g[6,9]==7,'statues remain solid'
- for label in ['CaveRileyGymLeader','CaveRileyGymGuide']:
+ for label in ([] if 'CaveRileyTeam' in sym else ['CaveRileyGymLeader','CaveRileyGymGuide']):
   # Each NPC is exactly a native jumptextfaceplayer command (opcode 0x51)
   # followed by its text pointer; no trainer flags or battle command are used.
   assert raw(label,1)==bytes([0x51]),('placeholder NPC must only talk',label)
- print('Compiled Riley placeholder gym: appended map ID/warp, connected interior, reachable leader/guide/statues, paired exits and dialogue-only NPCs passed')
+ print('Compiled Riley gym: appended map ID/warp, connected interior, reachable leader/guide/statues and paired exits passed')
