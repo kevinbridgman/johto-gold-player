@@ -187,7 +187,7 @@ CaveRileyPic::
 \tINCBIN "gfx/trainers/cave_riley.2bpp.lz"
 '''+BADGE_DISPLAY)
  edit('data/trainers/pic_pointers.asm',lambda s:s+'\nCaveRileyPicPointer::\n\tdba_pic CaveRileyPic\n')
- edit('data/trainers/palettes.asm',lambda s:s+'\nCaveRileyPalette::\n\tRGB 27, 22, 17\n\tRGB 9, 10, 12\n')
+ edit('data/trainers/palettes.asm',lambda s:s+'\nCaveRileyPalette::\n\tRGB 28, 22, 16\n\tRGB 10, 13, 19\n')
  # Brin already provides a shared pointer helper; insert Riley ahead of its
  # original selection without changing any ordinary/Brin branch targets.
  edit('engine/gfx/load_pics.asm',lambda s:once(s,'.GetPicPointer:\n','.GetPicPointer:\n'+CHECK+'''\tld a, [wTrainerClass]

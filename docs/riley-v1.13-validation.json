@@ -1,0 +1,41 @@
+{
+  "version": "1.13",
+  "compiled": {
+    "status": "pass",
+    "rom_sha1": "86e94fc25ea7407e16608d05a638b76632d98f94",
+    "selection_scope_cases": 64,
+    "checks": [
+      "six exact native teams/moves parsed",
+      "ordinary Misty party unchanged",
+      "six overworld poses, 56x56 portrait and Tidal Badge popup",
+      "one badge event at reserved bit 189",
+      "award after retail win/whiteout boundary",
+      "existing map and warp geometry checked by village validator"
+    ],
+    "limitations": [
+      "These isolated CPU checks do not replace the native battle/save flow or establish full campaign compatibility."
+    ]
+  },
+  "scope": {
+    "status": "pass",
+    "version": "1.13",
+    "base_release": "1.12",
+    "rom_sha1": "86e94fc25ea7407e16608d05a638b76632d98f94",
+    "changed_bytes": 508,
+    "all_symbol_addresses_unchanged": true,
+    "scope": "Only Riley battle-portrait pixels, her four palette bytes and generated cartridge/Stadium checksums differ. Overworld sprites, teams, badge, scripts and save layout unchanged."
+  },
+  "native": {
+    "status": "pass",
+    "checks": [
+      "clean emulator imports v1.12 normal save with six starters and Tidal Badge",
+      "native Riley battle intro displays new portrait",
+      "Riley trainer identity and six-opponent team unchanged"
+    ],
+    "limitations": [
+      "Art-only update; no new full campaign or balance claim."
+    ]
+  },
+  "approved_png_sha256": "eed3fa321ec36992bdb89da3e6110db1197b1f67658c10fab19dce85785d3ab4",
+  "patch_sha256": "04b1834493ea81f0edc0ff01b923fe29cbec35b8f2c742e5a7bdbaa97454d3e5"
+}

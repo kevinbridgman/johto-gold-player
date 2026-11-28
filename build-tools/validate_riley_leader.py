@@ -22,7 +22,7 @@ assert raw('CaveTidalBadgeGFX',784)==bytes(art['tidal_badge'])
 assert raw('CaveRileyShowTidalBadge.Palette',8)==bytes([255,127,220,50,232,93,0,0])
 entry=raw('OverworldSprites',97*6)[96*6:97*6]
 assert entry[:2]==sym['CaveRileySpriteGFX'][1].to_bytes(2,'little') and entry[3]==0x7e
-assert raw('CaveRileyPalette',4)==bytes([0xdb,0x46,0x49,0x31])
+assert raw('CaveRileyPalette',4)==bytes([0xdc,0x42,0xaa,0x4d])
 # Actual species/moves from the compiled game (not an injected battle stub).
 team=raw('CaveRileyTeam',44)
 assert team[:7]==bytes([0x91,0x88,0x8b,0x84,0x98,0x50,1]) # RILEY, moves

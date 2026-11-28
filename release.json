@@ -1,7 +1,7 @@
 {
   "id": "johto-starters-rival",
-  "name": "Lantern Hollow + Riley's Water Gym",
-  "version": "1.12",
-  "description": "Riley is now Lantern Hollow\u2019s Water gym leader, with original bandana/dark-hair sprites and battle art. Challenge Gyarados Lv20, Vaporeon Lv21, Quagsire Lv20, Lanturn Lv22, Azumarill Lv21 and Kingdra Lv24. Win her Tidal Badge and inspect either statue to see its wave design and your name. All prior village, shop, starter and EXP features remain.",
-  "notes": "Riley warns about the six-Pok\u00e9mon Lv20\u201324 team and asks before battling. Losses use normal blackout rules. The Tidal Badge is a separate permanent bonus honor; Gold\u2019s League badge card, HM permissions, stat/obedience rules and original story flags remain unchanged. Back up a normal save, select v1.12 and CONTINUE, including from inside the placeholder gym. Save size, existing IDs and addresses are retained; the badge uses formerly unused event 189. Numbered states remain exact-ROM-specific. Older releases remain available."
+  "name": "Lantern Hollow + Riley's Battle Portrait",
+  "version": "1.13",
+  "description": "Riley\u2019s battle introduction now uses the approved 56\u00d756 portrait with a clearer face, tied bandana, patterned bikini top and blue denim shorts. Her small overworld sprite, six-Pok\u00e9mon Water team and Tidal Badge remain as in v1.12. Includes all previous village, shop, starter and EXP features.",
+  "notes": "Art-only update: Riley\u2019s battle portrait and its palette change; teams, dialogue, maps, badge, other trainer art and save layout are unchanged. Continue from your normal v1.12 cartridge save; no New Game needed. Native battle-intro and prior-save import checks passed. Numbered states remain specific to their exact ROM. Older patches are preserved."
 }
