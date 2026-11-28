@@ -2,6 +2,16 @@
   "schemaVersion": 1,
   "patches": [
     {
+      "id": "johto-starters-rival-v1.13",
+      "name": "Lantern Hollow + Riley's Battle Portrait",
+      "version": "1.13",
+      "description": "Riley\u2019s battle introduction now uses the approved 56\u00d756 portrait with a clearer face, tied bandana, patterned bikini top and blue denim shorts. Her small overworld sprite, six-Pok\u00e9mon Water team and Tidal Badge remain as in v1.12. Includes all previous village, shop, starter and EXP features.",
+      "notes": "Art-only update: Riley\u2019s battle portrait and its palette change; teams, dialogue, maps, badge, other trainer art and save layout are unchanged. Continue from your normal v1.12 cartridge save; no New Game needed. Native battle-intro and prior-save import checks passed. Numbered states remain specific to their exact ROM. Older patches are preserved.",
+      "file": "patches/johto-starters-rival-v1.13.ips",
+      "sha256": "04b1834493ea81f0edc0ff01b923fe29cbec35b8f2c742e5a7bdbaa97454d3e5",
+      "baseSha1": "d8b8a3600a465308c9953dfa04f0081c05bdcb94"
+    },
+    {
       "id": "johto-starters-rival-v1.12",
       "name": "Lantern Hollow + Riley's Water Gym",
       "version": "1.12",
