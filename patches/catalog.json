@@ -2,6 +2,16 @@
   "schemaVersion": 1,
   "patches": [
     {
+      "id": "johto-starters-rival-v1.14",
+      "name": "Lantern Hollow + Riley's Tidal Sanctuary",
+      "version": "1.14",
+      "description": "Riley now guards a lit rare-Pok\u00e9mon cave with six level-100 Water partners, max DVs, held items and Full Restores. Defeat her and she steps aside to the northern ladder. The sanctuary has 21 morning/day/night land species, including all eleven Gen 1\u20132 legendaries/mythicals, plus three Surf species. All encounters are repeatable and catchable. Existing village/shop/starter/EXP features and approved art remain.",
+      "notes": "Optional endgame boss: the challenge warns about Lv100; normal blackout/money loss applies. Existing Tidal Badge owners already have cave access and may request a rematch. Land encounters need no HM or Flash; the optional lake uses normal Surf requirements. Continue from a normal cartridge save; old northern-gym positions recover safely. Existing IDs, saved-data layout and art are preserved. The cave is new map 24:19: leave it and save before reverting to older patches. Numbered states remain ROM-specific. Native gate, encounter/catch and save checks passed; win flow used a shortened HP fixture, and full balance/campaign remains unverified.",
+      "file": "patches/johto-starters-rival-v1.14.ips",
+      "sha256": "6330ac68fd7c2aae542542deec58c5077b764a8afb5460f42fddd6afe2d12e65",
+      "baseSha1": "d8b8a3600a465308c9953dfa04f0081c05bdcb94"
+    },
+    {
       "id": "johto-starters-rival-v1.13",
       "name": "Lantern Hollow + Riley's Battle Portrait",
       "version": "1.13",
