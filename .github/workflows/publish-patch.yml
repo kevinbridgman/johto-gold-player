@@ -40,7 +40,10 @@ jobs:
           make -C /tmp/rgbds -j"$(nproc)"
           sudo make -C /tmp/rgbds install
       - name: Fetch Pokémon Gold disassembly
-        run: git clone --depth 1 https://github.com/pret/pokegold.git /tmp/pokegold
+        run: |
+          git clone --depth 1 https://github.com/pret/pokegold.git /tmp/pokegold
+          git -C /tmp/pokegold fetch --depth 1 origin 2bbfba60051acfbed96d68fb5e40173a06df67d8
+          git -C /tmp/pokegold checkout --detach 2bbfba60051acfbed96d68fb5e40173a06df67d8
       - name: Build baseline and record fingerprint
         run: |
           make -C /tmp/pokegold gold -j"$(nproc)"
@@ -58,6 +61,7 @@ jobs:
           python3 build-tools/patch_brin_art.py /tmp/pokegold
           python3 build-tools/patch_riley_gym.py /tmp/pokegold
           python3 build-tools/patch_riley_leader.py /tmp/pokegold
+          python3 build-tools/patch_riley_sanctuary.py /tmp/pokegold
       - name: Build modified ROM and generate IPS
         run: |
           make -C /tmp/pokegold gold -j"$(nproc)"
@@ -78,6 +82,8 @@ jobs:
         run: /tmp/exp-validation/bin/python build-tools/validate_brin_art.py /tmp/pokegold/pokegold.gbc
       - name: Validate Riley team, badge and artwork scope
         run: /tmp/exp-validation/bin/python build-tools/validate_riley_leader.py /tmp/pokegold/pokegold.gbc
+      - name: Validate Riley boss and catchable sanctuary
+        run: /tmp/exp-validation/bin/python build-tools/validate_riley_sanctuary.py /tmp/pokegold/pokegold.gbc
       - name: Register immutable release (no ROM)
         run: python3 build-tools/publish_release.py --baseline /tmp/johto-original.gbc --patch /tmp/johto-release.ips
       - name: Publish IPS and catalog to public repository

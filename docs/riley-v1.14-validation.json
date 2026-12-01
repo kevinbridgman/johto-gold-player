@@ -1,0 +1,44 @@
+{
+  "version": "1.14",
+  "upstream_commit": "2bbfba60051acfbed96d68fb5e40173a06df67d8",
+  "compiled": {
+    "status": "pass",
+    "rom_sha1": "98acd6c65d327f50e3449dd5f974ac381d3d5c95",
+    "old_gym_positions_checked": 240,
+    "native_wild_slots_checked": 24,
+    "checks": [
+      "level-100 team/items/max DVs through retail party reader",
+      "Riley-only max DVs and trainer healing items",
+      "Misty unchanged",
+      "locked/unlocked paths and step-aside route",
+      "land loops, lake and return warp",
+      "all morning/day/night and surf encounters selected by retail code"
+    ],
+    "limitations": [
+      "RNG is fixed only to select each encounter slot; full campaign and exhaustive balance unverified."
+    ]
+  },
+  "compatibility": {
+    "status": "pass",
+    "unchanged_ram_symbols": 13199,
+    "approved_Riley_art_unchanged": true,
+    "map_appended": "24:19",
+    "gym_existing_exits_retained": true,
+    "event_bits_added": 0,
+    "unlocks_with_existing_tidal_badge": true
+  },
+  "clean_recipe_matches_native_rom": true,
+  "native_checks": [
+    "locked path cannot be bypassed",
+    "decline starts no battle",
+    "ordinary Magikarp loss blackouts and halves money without unlocking",
+    "first win awards badge and moves Riley up/up/left",
+    "prior badge save reopens with Riley aside and current NPC scripts",
+    "enter sanctuary and return through gym ladder",
+    "native wild Umbreon Lv50 caught with a Master Ball",
+    "normal save and fresh reopen inside cave retain Umbreon and badge"
+  ],
+  "limitations": [
+    "First-win path uses a native level-100 Mewtwo and temporary test-only enemy HP reduction to shorten battle; no exhaustive balance/full campaign claim."
+  ]
+}

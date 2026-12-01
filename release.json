@@ -1,7 +1,7 @@
 {
   "id": "johto-starters-rival",
-  "name": "Lantern Hollow + Riley's Battle Portrait",
-  "version": "1.13",
-  "description": "Riley\u2019s battle introduction now uses the approved 56\u00d756 portrait with a clearer face, tied bandana, patterned bikini top and blue denim shorts. Her small overworld sprite, six-Pok\u00e9mon Water team and Tidal Badge remain as in v1.12. Includes all previous village, shop, starter and EXP features.",
-  "notes": "Art-only update: Riley\u2019s battle portrait and its palette change; teams, dialogue, maps, badge, other trainer art and save layout are unchanged. Continue from your normal v1.12 cartridge save; no New Game needed. Native battle-intro and prior-save import checks passed. Numbered states remain specific to their exact ROM. Older patches are preserved."
+  "name": "Lantern Hollow + Riley's Tidal Sanctuary",
+  "version": "1.14",
+  "description": "Riley now guards a lit rare-Pok\u00e9mon cave with six level-100 Water partners, max DVs, held items and Full Restores. Defeat her and she steps aside to the northern ladder. The sanctuary has 21 morning/day/night land species, including all eleven Gen 1\u20132 legendaries/mythicals, plus three Surf species. All encounters are repeatable and catchable. Existing village/shop/starter/EXP features and approved art remain.",
+  "notes": "Optional endgame boss: the challenge warns about Lv100; normal blackout/money loss applies. Existing Tidal Badge owners already have cave access and may request a rematch. Land encounters need no HM or Flash; the optional lake uses normal Surf requirements. Continue from a normal cartridge save; old northern-gym positions recover safely. Existing IDs, saved-data layout and art are preserved. The cave is new map 24:19: leave it and save before reverting to older patches. Numbered states remain ROM-specific. Native gate, encounter/catch and save checks passed; win flow used a shortened HP fixture, and full balance/campaign remains unverified."
 }

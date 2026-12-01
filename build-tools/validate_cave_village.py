@@ -65,12 +65,12 @@ print('Compiled Lantern Hollow: every destination reachable, paired lodge/hall w
 if gym:
  assert raw('NewBarkCave_MapEvents',33)[28:33]==bytes([3,8,1,24,18]),'new gym appended as warp 6'
  assert (8,4) in seen and (7,6) in seen,'gym door and sign reachable from the street'
- assert raw('CaveRileyGym_MapScripts',2)==bytes([0,0]),'no automatic scenes or callbacks'
+ assert raw('CaveRileyGym_MapScripts',2)==bytes([0,1 if 'CaveTidalSanctuary_MapScripts' in sym else 0])
  attr=raw('CaveRileyGym_MapAttributes',12);assert attr[:3]==bytes([0,6,5]) and attr[-1]==0
  header=raw('MapGroup_NewBark',18*9)[17*9:18*9]
  assert header[0]==sym['CaveRileyGym_MapAttributes'][0] and header[3:5]==sym['CaveRileyGym_MapAttributes'][1].to_bytes(2,'little')
  e=raw('CaveRileyGym_MapEvents',13)
- assert e==bytes([0,0,2,11,4,6,24,14,11,5,6,24,14]),'both gym doors return to cave warp 6'
+ assert e==bytes([0,0,4 if 'CaveTidalSanctuary_MapScripts' in sym else 2,11,4,6,24,14,11,5,6,24,14]),'both gym doors return to cave warp 6'
  g=grid('CaveRileyGym',5,6,'TilesetEliteFourRoom');r=reachable(g,(4,11),[(4,3),(2,7)])
  for q in [(4,4),(3,7),(4,9),(5,9),(5,11)]:assert q in r,('gym approach blocked',q)
  assert g[3,9]==7 and g[6,9]==7,'statues remain solid'

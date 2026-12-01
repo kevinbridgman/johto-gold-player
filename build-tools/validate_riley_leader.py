@@ -24,12 +24,14 @@ entry=raw('OverworldSprites',97*6)[96*6:97*6]
 assert entry[:2]==sym['CaveRileySpriteGFX'][1].to_bytes(2,'little') and entry[3]==0x7e
 assert raw('CaveRileyPalette',4)==bytes([0xdc,0x42,0xaa,0x4d])
 # Actual species/moves from the compiled game (not an injected battle stub).
-team=raw('CaveRileyTeam',44)
-assert team[:7]==bytes([0x91,0x88,0x8b,0x84,0x98,0x50,1]) # RILEY, moves
-expected=[(20,130,[61,44,43,239]),(21,134,[55,98,28,151]),(20,195,[55,189,21,133]),
-          (22,171,[209,55,86,48]),(21,184,[61,205,111,39]),(24,230,[61,225,108,240])]
-for idx,(level,species,moves) in enumerate(expected):assert team[7+idx*6:13+idx*6]==bytes([level,species,*moves])
-assert team[43]==255
+sanctuary='CaveTidalSanctuary_MapScripts' in sym
+if not sanctuary:
+ team=raw('CaveRileyTeam',44)
+ assert team[:7]==bytes([0x91,0x88,0x8b,0x84,0x98,0x50,1])
+ expected=[(20,130,[61,44,43,239]),(21,134,[55,98,28,151]),(20,195,[55,189,21,133]),
+           (22,171,[209,55,86,48]),(21,184,[61,205,111,39]),(24,230,[61,225,108,240])]
+ for idx,(level,species,moves) in enumerate(expected):assert team[7+idx*6:13+idx*6]==bytes([level,species,*moves])
+ assert team[43]==255
 # First-time dialog gates battle; compiled event 189 is set only after retail
 # reloadmapafterbattle (which redirects losses to the original whiteout script).
 leader=raw('CaveRileyGymLeader',90)
@@ -74,7 +76,7 @@ for trainerid,species in [(1,[55,195,131,121]),(2,[130,134,195,171,184,230])]:
  call('ReadTrainerParty')
  count=p.memory[sym['wOTPartyCount'][1]];assert count==len(species)
  addr=sym['wOTPartySpecies'][1];assert list(p.memory[addr:addr+count])==species
- if trainerid==2:
+ if trainerid==2 and not sanctuary:
   for i,(level,species,moves) in enumerate([(20,130,[61,44,43,239]),(21,134,[55,98,28,151]),(20,195,[55,189,21,133]),(22,171,[209,55,86,48]),(21,184,[61,205,111,39]),(24,230,[61,225,108,240])],1):
    assert p.memory[sym[f'wOTPartyMon{i}Level'][1]]==level
    addr=sym[f'wOTPartyMon{i}Moves'][1];assert list(p.memory[addr:addr+4])==moves
