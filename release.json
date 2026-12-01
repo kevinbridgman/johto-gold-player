@@ -1,7 +1,7 @@
 {
   "id": "johto-starters-rival",
-  "name": "Lantern Hollow + Riley's Tidal Sanctuary",
-  "version": "1.14",
-  "description": "Riley now guards a lit rare-Pok\u00e9mon cave with six level-100 Water partners, max DVs, held items and Full Restores. Defeat her and she steps aside to the northern ladder. The sanctuary has 21 morning/day/night land species, including all eleven Gen 1\u20132 legendaries/mythicals, plus three Surf species. All encounters are repeatable and catchable. Existing village/shop/starter/EXP features and approved art remain.",
-  "notes": "Optional endgame boss: the challenge warns about Lv100; normal blackout/money loss applies. Existing Tidal Badge owners already have cave access and may request a rematch. Land encounters need no HM or Flash; the optional lake uses normal Surf requirements. Continue from a normal cartridge save; old northern-gym positions recover safely. Existing IDs, saved-data layout and art are preserved. The cave is new map 24:19: leave it and save before reverting to older patches. Numbered states remain ROM-specific. Native gate, encounter/catch and save checks passed; win flow used a shortened HP fixture, and full balance/campaign remains unverified."
+  "name": "Lantern Hollow + Tidal Depths",
+  "version": "1.15",
+  "description": "Explore four new sanctuary floors: Mossy Maze, Mirror Lake, Echo Passages and Starlight Grotto. Branching dry paths, two hidden supply caches, a free nurse, three tide stones and a five-Master-Ball treasure hunt. Different morning/day/night encounters on every floor, reaching level 85 in the heart. The final ladder is a shortcut back to the surface sanctuary. All earlier village, Riley and player features remain.",
+  "notes": "Continue your normal cartridge save. Original sanctuary encounters, Riley's Lv100 team, approved artwork, existing IDs and RAM/save layout are preserved. New maps append 24:20-23; quest progress uses six previously unused event bits 190-195. Every floor and reward is reachable without HMs or Flash; Surf remains optional. All catches are repeatable. Save outside the new floors before reverting to an older patch. Numbered states remain specific to the exact ROM."
 }

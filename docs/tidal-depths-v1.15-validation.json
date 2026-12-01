@@ -1,0 +1,114 @@
+{
+  "release": "1.15",
+  "upstream": "2bbfba60051acfbed96d68fb5e40173a06df67d8",
+  "toolchain": "RGBDS 1.0.4 / PyBoy 2.9.0",
+  "source_tests": {
+    "private": 51,
+    "public": 47
+  },
+  "compiled": {
+    "status": "pass",
+    "rom_sha1": "6ee0ec2b4f8f385a4cee79be04c62370f91ff990",
+    "dry_reachable_tiles": [
+      854,
+      718,
+      810,
+      879
+    ],
+    "native_wild_slots_checked": 96,
+    "checks": [
+      "Every floor and interaction reachable without HMs",
+      "Every dry walkable tile connected",
+      "All eight ladder destinations and surface append",
+      "84 land and 12 water slots through original native encounter selector"
+    ]
+  },
+  "native_exploration": {
+    "status": "pass",
+    "checks": [
+      "v1.14 normal save import keeps party, Umbreon and badge",
+      "all reciprocal ladders walked",
+      "three tide stones and two caches through real interactions",
+      "free nurse heals HP",
+      "missing stone prevents reward",
+      "full bag retains unclaimed reward; retry and one-time grant",
+      "normal save/reopen in Mossy Maze and Starlight Grotto",
+      "all quest bits and caches persist",
+      "final shortcut and gym exit walked"
+    ],
+    "fixtures": [
+      "Random returns 255 to suppress encounters only during navigation",
+      "party HP lowered to verify healing",
+      "all twelve ball stacks full, then five slots freed in one stack to verify retry"
+    ]
+  },
+  "compatibility": {
+    "status": "pass",
+    "unchanged_ram_symbols": 13199,
+    "unchanged_existing_map_script_sections": 370,
+    "village_sections_using_existing_continue_refresh": [
+      "CaveTrainingHall_MapScripts",
+      "CaveSupplyMart_MapScripts",
+      "CaveLodge_MapScripts",
+      "CaveTidalSanctuary_MapScripts"
+    ],
+    "art": "All Riley and Brin assets unchanged",
+    "clean_recipe_build": "byte-identical",
+    "rom_sha1": "6ee0ec2b4f8f385a4cee79be04c62370f91ff990",
+    "event_flags": {
+      "unchanged_named_ids": 1247,
+      "appended": {
+        "EVENT_TIDAL_MOSS_STONE": 190,
+        "EVENT_TIDAL_LAKE_STONE": 191,
+        "EVENT_TIDAL_CRYSTAL_STONE": 192,
+        "EVENT_TIDAL_TREASURE": 193,
+        "EVENT_TIDAL_MOSS_CACHE": 194,
+        "EVENT_TIDAL_CRYSTAL_CACHE": 195
+      }
+    },
+    "map_constants": {
+      "unchanged_named_ids": 374,
+      "appended": {
+        "CAVE_TIDAL_MOSS": [
+          24,
+          20
+        ],
+        "CAVE_TIDAL_LAKE": [
+          24,
+          21
+        ],
+        "CAVE_TIDAL_CRYSTAL": [
+          24,
+          22
+        ],
+        "CAVE_TIDAL_HEART": [
+          24,
+          23
+        ]
+      }
+    }
+  },
+  "village_migration": {
+    "status": "pass",
+    "old_v114_saves_reopened": [
+      "CaveSupplyMart",
+      "CaveLodge",
+      "CaveTrainingHall"
+    ],
+    "checks": [
+      "native SaveGameData produced older normal cartridge fixtures",
+      "six party members retained",
+      "script bank and object pointer use current ROM",
+      "NPC dialogue opened"
+    ],
+    "fixtures": [
+      "new-game Oak introduction skipped and map spawn selected in memory",
+      "party imported into fixtures before native save"
+    ]
+  },
+  "patch_sha256": "9e9d037d3a723f659055f7c27cb6a00bae51892afe1671a150e8fb4074829feb",
+  "limitations": [
+    "Encounter-slot RNG is fixed for selector checks; encounters are suppressed only in the navigation fixture.",
+    "Full campaign and game balance are not exhaustively tested."
+  ]
+}

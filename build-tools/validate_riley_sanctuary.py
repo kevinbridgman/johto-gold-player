@@ -29,7 +29,7 @@ for q in [(4,3),(4,2),(4,1),(3,1)]:assert room[q]==0,'step-aside route'
 cave=grid('CaveTidalSanctuary',16,12,'TilesetCaveColl');seen=reach(cave,(15,23),[(18,21)])
 assert len(seen)>350 and (15,22) in seen and (17,21) in seen
 assert any(c==0x29 for c in cave.values()),'surf lake'
-assert raw('CaveTidalSanctuary_MapEvents',8)==bytes([0,0,1,23,15,3,24,18])
+entry=raw('CaveTidalSanctuary_MapEvents',8);assert entry[2] in (1,2) and entry[:2]+entry[3:]==bytes([0,0,23,15,3,24,18])
 e=raw('CaveRileyGym_MapEvents',23);assert e[2]==4 and e[13:23]==bytes([0,4,1,24,19,0,5,1,24,19])
 # Canonical Gold species, move and item IDs for compiled ROM verification.
 species={'GYARADOS':130,'VAPOREON':134,'QUAGSIRE':195,'LANTURN':171,'AZUMARILL':184,'KINGDRA':230,
