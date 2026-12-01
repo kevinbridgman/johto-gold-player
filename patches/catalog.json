@@ -2,6 +2,16 @@
   "schemaVersion": 1,
   "patches": [
     {
+      "id": "johto-starters-rival-v1.15",
+      "name": "Lantern Hollow + Tidal Depths",
+      "version": "1.15",
+      "description": "Explore four new sanctuary floors: Mossy Maze, Mirror Lake, Echo Passages and Starlight Grotto. Branching dry paths, two hidden supply caches, a free nurse, three tide stones and a five-Master-Ball treasure hunt. Different morning/day/night encounters on every floor, reaching level 85 in the heart. The final ladder is a shortcut back to the surface sanctuary. All earlier village, Riley and player features remain.",
+      "notes": "Continue your normal cartridge save. Original sanctuary encounters, Riley's Lv100 team, approved artwork, existing IDs and RAM/save layout are preserved. New maps append 24:20-23; quest progress uses six previously unused event bits 190-195. Every floor and reward is reachable without HMs or Flash; Surf remains optional. All catches are repeatable. Save outside the new floors before reverting to an older patch. Numbered states remain specific to the exact ROM.",
+      "file": "patches/johto-starters-rival-v1.15.ips",
+      "sha256": "9e9d037d3a723f659055f7c27cb6a00bae51892afe1671a150e8fb4074829feb",
+      "baseSha1": "d8b8a3600a465308c9953dfa04f0081c05bdcb94"
+    },
+    {
       "id": "johto-starters-rival-v1.14",
       "name": "Lantern Hollow + Riley's Tidal Sanctuary",
       "version": "1.14",
